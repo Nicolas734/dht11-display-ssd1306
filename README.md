@@ -11,7 +11,7 @@ A **versão do firmware** é lida de um arquivo **JSON** gravado no ESP32 via **
   - **Adafruit GFX Library**
   - **Adafruit SSD1306**
   - **ArduinoJson**
-  - **LittleFS** (vem com o core ESP32)
+  - **LittleFS**
 
 ## Arquivo de versão (LittleFS)
 Crie a estrutura:
@@ -37,8 +37,3 @@ Exemplo de `data/version.json`:
    - Abra a *Command Palette*: `Ctrl+Shift+P`
    - Execute: **Upload LittleFS to Pico/ESP8266/ESP32**
 3. Reinicie a placa (botão **RESET/EN**) e abra o Serial Monitor (se necessário).
-
-## Observação (Serial)
-Os prints no Serial estão no `setup()`. Se abrir o Serial Monitor “tarde”, você pode não ver os logs.  
-Para debug, adicione um print periódico no `loop()`.
-
